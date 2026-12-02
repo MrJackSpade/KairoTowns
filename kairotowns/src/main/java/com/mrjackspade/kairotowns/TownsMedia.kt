@@ -21,6 +21,8 @@ object TownsMedia {
             "hd" to UiText.res(FrontendR.string.kairo_hard_disk)),
         maxBytes = mapOf("cd" to 2L * 1024 * 1024 * 1024, "fd" to 64L * 1024 * 1024, "hd" to 4L * 1024 * 1024 * 1024),
         guestName = "FM Towns",
+        // CD-ROMs are read-only; floppies and hard disks are the player's to change.
+        readOnly = setOf("cd"),
         data = mapOf("ccd" to listOf("img"), "mds" to listOf("mdf"), "cue" to listOf("bin", "img", "iso")),
         supersededBy = mapOf("cue" to setOf("ccd", "mds"), "iso" to setOf("cue")),
         probe = { head, size -> if (bootFloppy(head, size)) "fd" else null })
