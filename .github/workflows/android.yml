@@ -26,7 +26,7 @@ permissions:
 jobs:
   build:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
-    uses: MrJackSpade/Kairo/.github/workflows/app-build.yml@6d0f5e6ca921679ff87edda3a7949e9ef29016bf
+    uses: MrJackSpade/Kairo/.github/workflows/app-build.yml@29c69c732e2bd03248aa88e73d3b741acd82d01d
     with:
       module: kairotowns
       signed: ${{ inputs.signed || false }}

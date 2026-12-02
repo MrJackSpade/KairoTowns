@@ -19,7 +19,7 @@ jobs:
   announce:
     runs-on: ubuntu-24.04
     steps:
-      - uses: MrJackSpade/Kairo/.github/actions/discord-release@705f9d055d3d69273af523c6a1092d9cd378b3d8
+      - uses: MrJackSpade/Kairo/.github/actions/discord-release@29c69c732e2bd03248aa88e73d3b741acd82d01d
         with:
           webhook: ${{ secrets.KAIRO_DISCORD_RELEASE_WEBHOOK }}
           tag: ${{ github.event.release.tag_name || inputs.tag }}

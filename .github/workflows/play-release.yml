@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   publish:
-    uses: MrJackSpade/Kairo/.github/workflows/app-play-release.yml@6d0f5e6ca921679ff87edda3a7949e9ef29016bf
+    uses: MrJackSpade/Kairo/.github/workflows/app-play-release.yml@29c69c732e2bd03248aa88e73d3b741acd82d01d
     with:
       name: KairoTowns
       package: com.loxifi.kairotowns
