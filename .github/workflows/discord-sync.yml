@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   sync:
-    uses: MrJackSpade/Kairo/.github/workflows/discord-sync-run.yml@82f58e19190df3cb1738144cb93a3ea7cc9a0fdc
+    uses: MrJackSpade/Kairo/.github/workflows/discord-sync-run.yml@3298f5b0202c64cae5e101f32c49dd71be56211e
     with:
       issue: ${{ inputs.issue }}
     secrets:
